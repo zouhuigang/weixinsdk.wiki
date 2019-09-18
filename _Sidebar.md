@@ -9,3 +9,4 @@
 **其他问题**
 * [问题汇总](https://github.com/zouhuigang/weixinsdk/wiki/问题汇总)
 * [本地调试](https://github.com/zouhuigang/weixinsdk/wiki/本地调试)
+* [官方测试](https://mp.weixin.qq.com/debug/cgi-bin/sandbox?t=jsapisign)
