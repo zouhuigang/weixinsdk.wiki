@@ -7,6 +7,7 @@
 **具体使用**
 * [微信分享](https://github.com/zouhuigang/weixinsdk/wiki/微信分享)
 * [微信支付](https://github.com/zouhuigang/weixinsdk/wiki/微信支付)
+* [二维码](https://github.com/zouhuigang/weixinsdk/wiki/二维码)
 
 **其他问题**
 * [问题汇总](https://github.com/zouhuigang/weixinsdk/wiki/问题汇总)
